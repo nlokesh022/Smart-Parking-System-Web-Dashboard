@@ -1,0 +1,25 @@
+.card {
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.glow-lime {
+  text-shadow: 0 0 8px #a3e635, 0 0 16px #a3e635;
+}
+
+.glow-red {
+  text-shadow: 0 0 8px #f87171, 0 0 16px #f87171;
+}
+
+.border-glow-green {
+  border-color: #22c55e;
+  box-shadow: 0 0 10px rgba(34,197,94,0.6);
+}
+
+.border-glow-red {
+  border-color: #ef4444;
+  box-shadow: 0 0 10px rgba(239,68,68,0.6);
+}
+a

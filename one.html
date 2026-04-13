@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IoT Smart Parking Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen p-6">
+
+  <h1 class="text-4xl font-bold text-teal-400 text-center mb-2">
+    IoT Smart Parking System
+  </h1>
+  <p class="text-gray-400 text-center mb-8">
+    ThingSpeak Real-Time Dashboard
+  </p>
+
+  <!-- STATUS CARDS -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-10">
+
+    <div class="card">
+      <p class="text-gray-400">Available Slots</p>
+      <h2 id="available" class="text-5xl font-bold text-green-400">0</h2>
+    </div>
+
+    <div class="card">
+      <p class="text-gray-400">Occupied Slots</p>
+      <h2 id="occupied" class="text-5xl font-bold text-red-400">0</h2>
+    </div>
+
+    <div class="card">
+      <p class="text-gray-400">Gate Status</p>
+      <h2 id="gate" class="text-4xl font-bold text-red-400">Closed</h2>
+    </div>
+
+  </div>
+
+  <!-- PARKING SLOTS -->
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-2xl mb-4">Parking Slots</h2>
+    <div id="slots" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
